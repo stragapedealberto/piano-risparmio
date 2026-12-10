@@ -17,7 +17,7 @@ for($i = 0; $i < count($mese); $i++){
 }
 
 if($totale >= $obiettivo){
-    echo "Obiettivo Raggiunto. Hai in avanzo " . ($totale - $obiettivo) . " Euro";
+    echo "Obiettivo Raggiunto. Ti sono rimasti " . ($totale - $obiettivo) . " Euro";
 }else{
     echo "Non hai raggiunto l'obiettico, ti mancano " . ($obiettivo - $totale) . " Euro";
 }
