@@ -12,12 +12,12 @@ $totale = 0;
 
 for($i = 0; $i < count($mese); $i++){
     $totale += $mese[$i];
-    echo "Nel mese " . $i . "hai raggiunto " . $mese[$i] . "Euro";
-    echo "Totale nel mese: " . $totale;
+    echo "Nel mese " . ($i + 1) . " hai raggiunto " . $mese[$i] . " Euro<br>";
+    echo "Totale nel mese: " . $totale . "<br><br>";
 }
 
 if($totale >= $obiettivo){
-    echo "Obiettivo Raggiunto. Hai in avanzo " . ($totale - $obiettivo) . "Euro";
+    echo "Obiettivo Raggiunto. Hai in avanzo " . ($totale - $obiettivo) . " Euro";
 }else{
-    echo "Non hai raggiunto l'obiettico, ti mancano " . ($obiettivo - $totale) . "Euro";
+    echo "Non hai raggiunto l'obiettico, ti mancano " . ($obiettivo - $totale) . " Euro";
 }
